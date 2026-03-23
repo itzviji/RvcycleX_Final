@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la /c/Users/2479594/Desktop/'recyclexbackend_v4 \\(1\\)'/recyclexbackend)",
+      "Bash(find \"c:/Users/2479594/Desktop/recyclexbackend_v4 \\(1\\)/recyclexbackend/src\" -name \"*.java\")",
+      "Bash(xargs sed:*)"
+    ]
+  }
+}
